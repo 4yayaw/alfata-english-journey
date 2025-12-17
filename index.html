@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alfata English Journey</title>
+  <link rel="shortcut icon" href="IMG/logo.ico" type="image/x-icon">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #FFFFFF;
+      color: #333333;
+    }
+
+    .navbar {
+      background-color: #E6F9FF;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    }
+
+    .navbar-logo {
+      height: 45px;
+      margin-right: 10px;
+    }
+
+    .navbar-brand {
+      color: #10e0d2 !important;
+      font-weight: 600;
+    }
+
+    .nav-link {
+      color: #333333 !important;
+      transition: color 0.3s;
+    }
+
+    .nav-link:hover {
+      color: #10e0d2 !important;
+    }
+
+    .hero {
+      background-color: #E6F9FF;
+      padding: 100px 0;
+      text-align: center;
+    }
+
+    .hero h1 {
+      color: #10e0d2;
+      font-weight: 700;
+    }
+
+    .btn-primary {
+      background-color: #10e0d2;
+      border: none;
+    }
+
+    .btn-primary:hover {
+      background-color: #00B2E6;
+    }
+
+    .about,
+    .programs,
+    .testimonials,
+    .contact,
+    .joinus {
+      padding: 80px 0;
+    }
+
+    .about img,
+    .joinus img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .program-card img {
+      border-radius: 10px 10px 0 0;
+    }
+
+    .testimonials img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .joinus {
+      position: relative;
+      background: url('images/joinus-bg.jpg') center/cover no-repeat;
+      color: #fff;
+    }
+
+    .joinus::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 28, 40, 0.5);
+      border-radius: 0;
+    }
+
+    .joinus .container {
+      position: relative;
+      z-index: 2;
+    }
+
+    .joinus-form {
+      background: rgba(255, 255, 255, 0.2);
+      padding: 30px;
+      border-radius: 15px;
+      backdrop-filter: blur(10px);
+      color: #fff;
+      max-width: 400px;
+      margin-left: auto;
+    }
+
+    footer {
+      background-color: #E6F9FF;
+      text-align: center;
+      padding: 20px;
+      color: #333333;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        padding: 60px 20px;
+      }
+
+      .joinus-form {
+        margin: 0 auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#home">
+        <img src="IMG/AEJ icon.png" alt="Logo" class="navbar-logo">
+        Alfata English Journey
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#programs">Programs</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="#joinus">Join Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <a class="navbar-brand d-flex align-items-center" href="#home">
+        <img src="IMG/ALFATA icon.png" alt="Logo" class="navbar-logo">
+
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container">
+      <h1>Learning English Confidently</h1>
+      <p>Experiance, interactive and Excited learning journey with us today!</p>
+      <a href="#joinus" class="btn btn-primary mt-3">Join Now</a>
+      <div class="mt-5">
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <img src="IMG/misnad.jpeg" alt="About Us">
+        </div>
+        <div class="col-md-6">
+          <h2 style="color:#10e0d2;">Why Choose Alfata English Journey?</h2>
+          <p>We provide a modern and interactive approach to learning English. Our english teachers experienced help you
+            improve
+            speaking, listening, reading, and writing in a fun and engaging way.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs -->
+  <section class="programs" id="programs">
+    <div class="container text-center">
+      <h2 style="color:#10e0d2;">Our Programs</h2>
+      <div class="row mt-4">
+        <div class="col-md-4">
+          <div class="card program-card">
+            <img src="IMG/phonics.jpeg" class="card-img-top" alt="Beginner">
+            <div class="card-body">
+              <h5 class="card-title">Phonics class</h5>
+              <p>Start your English journey with the basics of grammar, vocabulary, and pronunciation.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card program-card">
+            <img src="IMG/bljr dluar.jpeg" class="card-img-top" alt="Intermediate">
+            <div class="card-body">
+              <h5 class="card-title">Field Trip Presentation</h5>
+              <p>Enhance your fluency and comprehension with real-life topics and interactive lessons.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card program-card">
+            <img src="IMG/anak anak travel.jpeg" class="card-img-top" alt="Advanced">
+            <div class="card-body">
+              <h5 class="card-title">Overseas Travel</h5>
+              <p>Master your English for academic, business, or professional success.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials bg-light" id="testimonials">
+    <div class="container text-center">
+      <h2 style="color:#10e0d2;">What Our Students Say</h2>
+      <div class="row mt-4">
+        <div class="col-md-4">
+          <img src="IMG/gz.jpeg" alt="Student 1">
+          <p class="mt-3">“After studying with Miss, I’ve gained a lot of new insights. Miss Nad is both humble and
+            firm.”</p>
+          <h6>- M. Ghazy Balthazar.</h6>
+        </div>
+        <div class="col-md-4">
+          <img src="IMG/ka'thiya.jpeg" alt="Student 2">
+          <p class="mt-3">“Learning English with Miss Nadia is always fun. She teaches passionately, so we can feel her
+            love. Miss Nadia always uses different methods in her teaching, which makes learning more enjoyable. I could
+            say that Miss Nadia always teaches us meaningful learning. We learn through fun activities such as
+            role-playing, cooking, and games. I don't think I could speak English fluently without taking a course with
+            Miss Nadia. I feel so grateful to be Miss Nadia's student. Miss Nadia is one of my motivations for becoming
+            a teacher. I learned so much from Miss Nadia.”</p>
+          <h6>- Fathiya Rahma.</h6>
+        </div>
+        <div class="col-md-4">
+          <img src="IMG/syl.jpeg" alt="Student 3">
+          <p class="mt-3">“Miss Nadia never scolded us if we failed, but motivated us to keep trying again and again.
+            Miss also cared about the children without discriminating against one another. We were also never forced to
+            get 100% marks. "Miss just wants you to be able to!" -Miss Nadia.”</p>
+          <h6>- Dhahara Marsyila.</h6>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join Us -->
+  <section class="joinus" id="joinus">
+    <div class="container">
+      <div class="row justify-content-end">
+        <div class="col-md-5">
+          <div class="joinus-form">
+            <h3>Join Us Today!</h3>
+            <form id="joinForm">
+              <div class="mb-3">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" id="name" class="form-control" required>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" id="email" class="form-control" required>
+              </div>
+              <div class="mb-3">
+                <label for="phone" class="form-label">Phone</label>
+                <input type="text" id="phone" class="form-control" required>
+              </div>
+              <button type="submit" class="btn btn-primary w-100">Register</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="container text-center">
+      <h2 style="color:#10e0d2;">Contact Us</h2>
+      <p>Instagram: <a href="htpps://www.instagram.com/englishtenthusiast/" class="text fw-bold"> @englishtenthusiast </a> | Phone: 0812 3456
+        7890</p>
+      <p>Follow us on social media for updates and tips!</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2010 Alfata English Journey course. All Rights Reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+
+    document.getElementById('joinForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      alert('Thank you for registering!');
+      this.reset();
+    });
+  </script>
+</body>
+
+</html>
